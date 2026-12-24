@@ -24,3 +24,4 @@ Thumbs.db  # Windows
 
 # Свои файлы
 tmp_data.txt
+my.env
